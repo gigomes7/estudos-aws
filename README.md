@@ -37,6 +37,7 @@ Resumos autorais organizados a partir dos slides e anotações das aulas da Esco
 | [05 — Gerenciamento de arquivos de log](materiais-de-estudo/linux/05-gerenciamento-de-arquivos-de-log.md) | Syslog, /var/log, head, tail, less, grep, lastlog e logrotate | 245 |
 | [06 — Como trabalhar com comandos](materiais-de-estudo/linux/06-como-trabalhar-com-comandos.md) | Bash, curingas, aspas, redirecionamentos, pipes, grep, cut, sed, sort, uniq e awk | Aula teórica e exercícios sugeridos |
 | [07 — O shell Bash](materiais-de-estudo/linux/07-o-shell-bash.md) | Variáveis, ambiente, export, PATH, alias e arquivos de inicialização | 249 |
+| [08 — Scripts de Shell Bash](materiais-de-estudo/linux/08-scripts-de-shell-bash.md) | Scripts .sh, shebang, variáveis, argumentos, read, if/else, test, for, while, until, break, continue e exit | Aula teórica e exercícios sugeridos |
 
 **Observação:** estes materiais são notas de estudo, não cópias integrais dos slides originais, e os comandos ilustrativos não representam execução adicional na AWS.
 

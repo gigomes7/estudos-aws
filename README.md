@@ -18,6 +18,7 @@ Meus registros de estudo e laboratórios práticos na AWS, com explicações sim
 | [243 — Gerenciamento de software no Linux](laboratorios/243-gerenciamento-software-linux/README.md) | YUM, histórico/undo, Python, pip, AWS CLI e EC2 | httpd instalado e revertido; consulta AWS CLI confirmou t3.micro |
 | [245 — Gerenciar arquivos de log no Linux](laboratorios/245-gerenciar-arquivos-log-linux/README.md) | less, logs de autenticação, eventos SSH/PAM e lastlog | Leitura de secure confirmada; último login do ec2-user identificado |
 | [247 — Trabalhar com comandos no Linux](laboratorios/247-trabalhar-com-comandos-linux/README.md) | tee, sort, pipe, grep, cut e sed | Arquivos criados; filtros e substituições validados; laboratório encerrado |
+| [249 — Shell Bash](laboratorios/249-shell-bash/README.md) | alias, tar, execução de scripts e PATH | Backup CompanyA criado; hello.sh executado via PATH; lab encerrado |
 | [265 — Comandos de solução de problemas de protocolo da Internet](laboratorios/265-comandos-solucao-problemas-protocolo-internet/README.md) | SSH, ping, traceroute, netstat, telnet e curl em EC2 Linux | Ping 5/5, TCP/80 conectado, HTTPS `200 OK` |
 | [266 — Solucionar problemas de rede](laboratorios/266-solucionar-problemas-de-rede/README.md) | Diagnóstico do Apache, Security Group, Network ACL, curl e ss | Apache iniciado, porta HTTP liberada e página de teste aberta |
 
@@ -35,6 +36,7 @@ Resumos autorais organizados a partir dos slides e anotações das aulas da Esco
 | [04 — Gerenciamento de software](materiais-de-estudo/linux/04-gerenciamento-de-software.md) | RPM, YUM, DPKG, APT, repositórios, wget, curl e AWS CLI | 243 |
 | [05 — Gerenciamento de arquivos de log](materiais-de-estudo/linux/05-gerenciamento-de-arquivos-de-log.md) | Syslog, /var/log, head, tail, less, grep, lastlog e logrotate | 245 |
 | [06 — Como trabalhar com comandos](materiais-de-estudo/linux/06-como-trabalhar-com-comandos.md) | Bash, curingas, aspas, redirecionamentos, pipes, grep, cut, sed, sort, uniq e awk | Aula teórica e exercícios sugeridos |
+| [07 — O shell Bash](materiais-de-estudo/linux/07-o-shell-bash.md) | Variáveis, ambiente, export, PATH, alias e arquivos de inicialização | 249 |
 
 **Observação:** estes materiais são notas de estudo, não cópias integrais dos slides originais, e os comandos ilustrativos não representam execução adicional na AWS.
 

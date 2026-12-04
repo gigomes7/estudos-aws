@@ -19,6 +19,7 @@ Meus registros de estudo e laboratórios práticos na AWS, com explicações sim
 | [245 — Gerenciar arquivos de log no Linux](laboratorios/245-gerenciar-arquivos-log-linux/README.md) | less, logs de autenticação, eventos SSH/PAM e lastlog | Leitura de secure confirmada; último login do ec2-user identificado |
 | [247 — Trabalhar com comandos no Linux](laboratorios/247-trabalhar-com-comandos-linux/README.md) | tee, sort, pipe, grep, cut e sed | Arquivos criados; filtros e substituições validados; laboratório encerrado |
 | [249 — Shell Bash](laboratorios/249-shell-bash/README.md) | alias, tar, execução de scripts e PATH | Backup CompanyA criado; hello.sh executado via PATH; lab encerrado |
+| [251 — Scripts de Shell Bash](laboratorios/251-scripts-de-shell-bash/README.md) | Criar backup.sh com data/hora e tar.gz na EC2 | Backup CompanyA criado (386 bytes) e laboratório encerrado |
 | [265 — Comandos de solução de problemas de protocolo da Internet](laboratorios/265-comandos-solucao-problemas-protocolo-internet/README.md) | SSH, ping, traceroute, netstat, telnet e curl em EC2 Linux | Ping 5/5, TCP/80 conectado, HTTPS `200 OK` |
 | [266 — Solucionar problemas de rede](laboratorios/266-solucionar-problemas-de-rede/README.md) | Diagnóstico do Apache, Security Group, Network ACL, curl e ss | Apache iniciado, porta HTTP liberada e página de teste aberta |
 
@@ -38,6 +39,13 @@ Resumos autorais organizados a partir dos slides e anotações das aulas da Esco
 | [06 — Como trabalhar com comandos](materiais-de-estudo/linux/06-como-trabalhar-com-comandos.md) | Bash, curingas, aspas, redirecionamentos, pipes, grep, cut, sed, sort, uniq e awk | Aula teórica e exercícios sugeridos |
 | [07 — O shell Bash](materiais-de-estudo/linux/07-o-shell-bash.md) | Variáveis, ambiente, export, PATH, alias e arquivos de inicialização | 249 |
 | [08 — Scripts de Shell Bash](materiais-de-estudo/linux/08-scripts-de-shell-bash.md) | Scripts .sh, shebang, variáveis, argumentos, read, if/else, test, for, while, until, break, continue e exit | Aula teórica e exercícios sugeridos |
+
+
+## Práticas de aula — Linux
+
+| Atividade | Conteúdo | Observação |
+| --- | --- | --- |
+| [Scripts Bash — for, until e while](praticas-em-aula/linux/for-until-while-bash/README.md) | Criar pastas de alunos e simular carga de bateria com loops | Códigos feitos com professor; resultados esperados distinguidos de saídas confirmadas |
 
 **Observação:** estes materiais são notas de estudo, não cópias integrais dos slides originais, e os comandos ilustrativos não representam execução adicional na AWS.
 

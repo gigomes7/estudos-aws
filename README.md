@@ -40,14 +40,14 @@ Resumos autorais organizados a partir dos slides e anotações das aulas da Esco
 | [07 — O shell Bash](materiais-de-estudo/linux/07-o-shell-bash.md) | Variáveis, ambiente, export, PATH, alias e arquivos de inicialização | 249 |
 | [08 — Scripts de Shell Bash](materiais-de-estudo/linux/08-scripts-de-shell-bash.md) | Scripts .sh, shebang, variáveis, argumentos, read, if/else, test, for, while, until, break, continue e exit | Aula teórica e exercícios sugeridos |
 
+**Observação:** estes materiais são notas de estudo, não cópias integrais dos slides originais, e os comandos ilustrativos não representam execução adicional na AWS.
+
 
 ## Práticas de aula — Linux
 
 | Atividade | Conteúdo | Observação |
 | --- | --- | --- |
 | [Scripts Bash — for, until e while](praticas-em-aula/linux/for-until-while-bash/README.md) | Criar pastas de alunos e simular carga de bateria com loops | Códigos feitos com professor; resultados esperados distinguidos de saídas confirmadas |
-
-**Observação:** estes materiais são notas de estudo, não cópias integrais dos slides originais, e os comandos ilustrativos não representam execução adicional na AWS.
 
 ## Sobre os registros
 

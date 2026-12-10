@@ -85,19 +85,19 @@ As imagens abaixo são recortes de capturas fornecidas durante a prática, prepa
 
 ### Descobertas antes da correção
 
-![Amazon Inspector: quatro descobertas ativas](imagens/01-descobertas.webp)
+![Amazon Inspector: quatro descobertas ativas](imagens/01-descobertas.png)
 
 ### Alteração implantada na função Lambda
 
-![AWS Lambda: requirements.txt alterado para requests e confirmação de sucesso](imagens/02-lambda-corrigida.webp)
+![AWS Lambda: requirements.txt alterado para requests e confirmação de sucesso](imagens/02-lambda-corrigida.png)
 
 ### Descobertas fechadas após a correção
 
-![Amazon Inspector: CVE-2023-32681 exibida entre descobertas fechadas](imagens/03-descobertas-fechadas.webp)
+![Amazon Inspector: CVE-2023-32681 exibida entre descobertas fechadas](imagens/03-descobertas-fechadas.png)
 
 ### Cobertura e nova verificação
 
-![Amazon Inspector: duas funções monitoradas e última verificação atualizada](imagens/04-cobertura-final.webp)
+![Amazon Inspector: duas funções monitoradas e última verificação atualizada](imagens/04-cobertura-final.png)
 
 ## Aprendizados
 

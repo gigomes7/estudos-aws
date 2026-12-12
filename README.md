@@ -23,6 +23,8 @@ Meus registros de estudo e laboratórios práticos na AWS, com explicações sim
 | [265 — Comandos de solução de problemas de protocolo da Internet](laboratorios/265-comandos-solucao-problemas-protocolo-internet/README.md) | SSH, ping, traceroute, netstat, telnet e curl em EC2 Linux | Ping 5/5, TCP/80 conectado, HTTPS `200 OK` |
 | [266 — Solucionar problemas de rede](laboratorios/266-solucionar-problemas-de-rede/README.md) | Diagnóstico do Apache, Security Group, Network ACL, curl e ss | Apache iniciado, porta HTTP liberada e página de teste aberta |
 | [276 — Endurecimento da rede: Amazon Inspector](laboratorios/276-endurecimento-da-rede-amazon-inspector/README.md) | Amazon Inspector, Lambda, CVE, pacote requests e validação da remediação | 4 descobertas fechadas; função atualizada; 2/2 funções monitoradas |
+| [277 — Endurecimento de sistemas](laboratorios/277-endurecimento-de-sistemas/README.md) | Systems Manager, Patch Manager, baselines, tags e conformidade | 6/6 instâncias em conformidade (100%) |
+| [278 — Proteção de dados usando criptografia](laboratorios/278-protecao-de-dados-usando-criptografia/README.md) | AWS KMS, IAM, Session Manager, Python 3.13 e Encryption CLI | Criptografia e descriptografia com código 0; texto original recuperado |
 
 As duas VPCs dos laboratórios 01 e 02 usam `192.168.0.0/18`, em exercícios separados. Seus blocos de sub-rede são diferentes: `/26` e `/28`.
 

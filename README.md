@@ -26,6 +26,7 @@ Meus registros de estudo e laboratórios práticos na AWS, com explicações sim
 | [277 — Endurecimento de sistemas](laboratorios/277-endurecimento-de-sistemas/README.md) | Systems Manager, Patch Manager, baselines, tags e conformidade | 6/6 instâncias em conformidade (100%) |
 | [278 — Proteção de dados usando criptografia](laboratorios/278-protecao-de-dados-usando-criptografia/README.md) | AWS KMS, IAM, Session Manager, Python 3.13 e Encryption CLI | Criptografia e descriptografia com código 0; texto original recuperado |
 | [279 — Introdução ao gerenciamento de identidade e acesso (IAM)](laboratorios/279-introducao-ao-iam/README.md) | IAM, usuários, grupos, políticas JSON, S3, EC2 e SCP | Permissões validadas para três usuários; instância Web Server interrompida pelo usuário autorizado |
+| [280 — Firewall Malware](laboratorios/280-firewall-malware/README.md) | AWS Network Firewall, Session Manager, Suricata, regras stateless/stateful e troubleshooting | Dois downloads de teste sem resposta após correção; arquivos removidos |
 
 As duas VPCs dos laboratórios 01 e 02 usam `192.168.0.0/18`, em exercícios separados. Seus blocos de sub-rede são diferentes: `/26` e `/28`.
 
@@ -47,6 +48,13 @@ Resumos autorais organizados a partir dos slides e anotações das aulas da Esco
 **Observação:** estes materiais são notas de estudo, não cópias integrais dos slides originais, e os comandos ilustrativos não representam execução adicional na AWS.
 
 
+## Materiais de estudo — Segurança e governança
+
+| Aula | Principais assuntos |
+| --- | --- |
+| [AWS CloudTrail](materiais-de-estudo/seguranca/aws-cloudtrail.md) | Auditoria de atividades, eventos, histórico, logs S3 e integridade |
+| [AWS Config](materiais-de-estudo/seguranca/aws-config.md) | Inventário, histórico de configuração, regras, conformidade, S3 e SNS |
+
 ## Práticas de aula — Linux
 
 | Atividade | Conteúdo | Observação |
@@ -55,7 +63,7 @@ Resumos autorais organizados a partir dos slides e anotações das aulas da Esco
 
 ## Sobre os registros
 
-Os textos foram organizados a partir do histórico das aulas e dos resultados dos laboratórios. Os registros documentam a execução que foi relatada e não representam uma nova execução na AWS durante a publicação. Detalhes não confirmados e capturas originais não foram adicionados.
+Os textos foram organizados a partir do histórico das aulas e dos resultados dos laboratórios. Os registros documentam a execução que foi relatada e não representam uma nova execução na AWS durante a publicação. Detalhes não confirmados são identificados como tais. Quando há evidências visuais de laboratório, são usadas cópias revisadas com identificadores confidenciais removidos, não as capturas originais sem revisão.
 
 ## Segurança
 
